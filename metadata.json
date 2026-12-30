@@ -1,0 +1,7 @@
+{
+  "name": "10-Second Video Studio",
+  "description": "Create, animate, and export professional 10-second videos with AI scene generation, timeline editing, custom text overlays, filters, and canvas rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
